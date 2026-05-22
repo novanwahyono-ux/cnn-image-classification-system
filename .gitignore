@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# Virtual Environment
+venv/
+.env/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# VSCode
+.vscode/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Temporary Files
+*.tmp
+*.temp
+
+# TensorBoard
+logs/
+
+# Dataset
+/data/
+/datasets/
+
+# Large cache
+.cache/
+
+# Build
+build/
+dist/
+
+# Environment Variables
+.env
